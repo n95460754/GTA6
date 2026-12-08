@@ -79,7 +79,7 @@ node manager.js --build --only=win,linux
 
 - **Tests:** ✅ 16 passed, 0 failed
 - **Engine:** 26 modules, 2830 lines of strict ES5
-- **Updated:** 2026-12-07 08:55 UTC
+- **Updated:** 2026-12-08 02:34 UTC
 
 ### Release files
 | File | Size |

@@ -79,16 +79,16 @@ node manager.js --build --only=win,linux
 
 - **Tests:** ✅ 16 passed, 0 failed
 - **Engine:** 26 modules, 2832 lines of strict ES5
-- **Updated:** 2026-12-23 16:36 UTC
+- **Updated:** 2026-12-23 16:48 UTC
 
 ### Release files
 | File | Size |
 |---|---|
-| [`NeonTide-android.apk`](releases/NeonTide-android.apk) | 3.7 MB |
-| [`NeonTide-linux-amd64.deb`](releases/NeonTide-linux-amd64.deb) | 65.9 MB |
-| [`NeonTide-linux-x64.tar.xz`](releases/NeonTide-linux-x64.tar.xz) | 65.6 MB |
+| [`NeonTide-android.apk`](releases/NeonTide-android.apk) | 3.6 MB |
+| [`NeonTide-linux-amd64.deb`](releases/NeonTide-linux-amd64.deb) | 65.2 MB |
+| [`NeonTide-linux-x64.tar.xz`](releases/NeonTide-linux-x64.tar.xz) | 65.0 MB |
 | [`NeonTide-web-PS4-PS5.html`](releases/NeonTide-web-PS4-PS5.html) | 0.2 MB |
-| [`NeonTide-windows-x64.7z`](releases/NeonTide-windows-x64.7z) | 64.8 MB |
+| [`NeonTide-windows-x64.7z`](releases/NeonTide-windows-x64.7z) | 64.2 MB |
 | [`NeonTide-windowsXP-nwjs-app.zip`](releases/NeonTide-windowsXP-nwjs-app.zip) | 0.1 MB |
 
 ### Cheat codes

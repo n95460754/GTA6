@@ -11,6 +11,8 @@ function setPipe(p, why) {
   var wasLow = gfx.low;
   gfx.p3d = p === '3d'; gfx.low = p === 'top';
   if (gfx.p3d) { C3.ready = false; }
+  /* leaving 3D (Esc-less auto drop or manual switch): release mouse-look so 2.5D/top can aim at the cursor again */
+  else if (mouse.locked && document.exitPointerLock) { try { document.exitPointerLock(); } catch (e) { } mouse.locked = false; }
   if (wasLow !== gfx.low) { resize(); }
   notify('SYSTEM', 'Graphics pipe: ' + pipeName() + (why ? ' [' + why + ']' : ''), '#ffe600');
 }
